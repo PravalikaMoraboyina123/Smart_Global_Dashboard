@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Global Explorer Dashboard</title>
+  <meta name="description" content="A futuristic portfolio-grade global analytics dashboard." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-orb orb-one"></div>
+  <div class="bg-orb orb-two"></div>
+  <div class="bg-orb orb-three"></div>
+
+  <main class="app-shell">
+    <header class="hero-card glass-panel">
+      <div>
+        <p class="eyebrow">Portfolio-grade global analytics</p>
+        <h1>Global Explorer Dashboard</h1>
+        <p class="subtext">A modern, futuristic dashboard for country intelligence, weather, news, rates, and live map visualization.</p>
+      </div>
+      <div class="hero-badges">
+        <span>Live APIs</span>
+        <span>Responsive</span>
+        <span>Glassmorphism</span>
+      </div>
+    </header>
+
+    <section class="search-panel glass-panel">
+      <label for="countryInput" class="search-label">Search country</label>
+      <div class="search-row">
+        <div class="search-input-wrap">
+          <i class="bi bi-search"></i>
+          <input id="countryInput" type="text" placeholder="Try India, Japan, USA, Germany..." />
+        </div>
+        <button id="searchBtn" class="primary-btn" type="button">Search</button>
+        <div id="loader" class="loader hidden" aria-hidden="true"></div>
+      </div>
+      <p class="hint">Press Enter to fetch country, weather, news, currencies, and map data.</p>
+    </section>
+
+    <section id="kpiSection" class="kpi-grid"></section>
+
+    <section class="content-grid">
+      <article id="countries" class="glass-panel dash-card skeleton-card"></article>
+      <article id="weather" class="glass-panel dash-card skeleton-card"></article>
+      <article id="details" class="glass-panel dash-card skeleton-card"></article>
+    </section>
+
+    <section class="content-grid two-col">
+      <article class="glass-panel dash-card">
+        <div class="card-head">
+          <div>
+            <p class="pill">Map</p>
+            <h2>Country Location</h2>
+          </div>
+          <span class="mini-chip">Leaflet.js</span>
+        </div>
+        <div id="map" class="map-card"></div>
+      </article>
+    </section>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
